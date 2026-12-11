@@ -1,0 +1,47 @@
+"""Central Configuration File for College Admissions Model Project.
+
+This file contains all shared constants, names, and configuration values
+used across the project. Import from this file instead of duplicating values.
+
+Usage:
+    from config import train_data_name, experiment_name, artifact_path_name
+"""
+
+# =============================================================================
+# Data Migration
+# =============================================================================
+train_data_name = "admissions-train-data"
+test_data_name = "admissions-test-data"
+
+
+# =============================================================================
+# Environment Configuration
+# =============================================================================
+custom_env_name = "admissions_environment"
+
+
+# =============================================================================
+# Model Training Configuration
+# =============================================================================
+experiment_name = "model_training"
+artifact_path_name = "admissions_model"
+
+
+# =============================================================================
+# Compute Configuration
+# =============================================================================
+compute_cluster = "genai-cert-compute-cluster"
+
+
+# =============================================================================
+# Deployment Configuration
+# =============================================================================
+online_endpoint_name = "admissions-endpoint348957"
+deployment_name = "admissions-deployment"
+
+
+# =============================================================================
+# Responsible AI Dashboard Configuration
+# =============================================================================
+rai_experiment_name = "Responsible_AI_Insights_Admissions_Model"
+
